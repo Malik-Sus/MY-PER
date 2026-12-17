@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amal &amp; Gayathri | Engagement Invitation</title>
+  <meta name="description" content="Join us to celebrate the engagement ceremony of Amal & Gayathri on 28 April 2027 at MGM Auditorium, Elikkulam." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-cover">
+  <!-- DEDICATED FIRST PAGE (COVER PORTAL) -->
+  <main class="cover-portal" id="cover-screen" aria-label="Invitation Cover">
+    <div class="arch-envelope">
+      <div class="arch-inner">
+        <svg class="botanical-crest" viewBox="0 0 220 72" aria-hidden="true">
+          <path d="M20,52 Q110,12 200,52" fill="none" stroke="#c89d4c" stroke-width="1.5" />
+          <g fill="#2b6b52" opacity="0.88">
+            <ellipse cx="64" cy="36" rx="14" ry="5" transform="rotate(-24 64 36)" />
+            <ellipse cx="156" cy="36" rx="14" ry="5" transform="rotate(24 156 36)" />
+            <ellipse cx="86" cy="26" rx="11" ry="4.5" transform="rotate(-14 86 26)" />
+            <ellipse cx="134" cy="26" rx="11" ry="4.5" transform="rotate(14 134 26)" />
+          </g>
+          <g transform="translate(110,24)" fill="#e8b89a" stroke="#c89d4c" stroke-width="1.2">
+            <path d="M0,-16 Q9,-5 0,6 Q-9,-5 0,-16 Z" fill="#f3d2be" />
+            <path d="M-2,4 Q-15,-4 -14,-13 Q-5,-10 -2,4 Z" />
+            <path d="M2,4 Q15,-4 14,-13 Q5,-10 2,4 Z" />
+          </g>
+        </svg>
+
+        <p class="kicker" data-field="coverKicker"></p>
+        <div class="cover-monogram" data-field="monogramText"></div>
+        <p class="kicker kicker-light" data-field="coverSubtitle"></p>
+        <h1 class="cover-title"><span data-field="firstName"></span> &amp; <span data-field="secondName"></span></h1>
+
+        <div class="cover-arch-frame">
+          <img id="cover-photo" class="cover-photo" alt="Couple portrait" hidden />
+          <div id="cover-fallback" class="cover-fallback" aria-hidden="true">
+            <svg viewBox="0 0 200 220" class="rings-arch-svg">
+              <path d="M22,205 L22,95 A78,78 0 0,1 178,95 L178,205" fill="none" stroke="#c89d4c" stroke-width="1.6" />
+              <g transform="translate(100,112)" fill="none" stroke-width="3">
+                <circle cx="-14" cy="0" r="22" stroke="#e9c882" />
+                <circle cx="14" cy="0" r="22" stroke="#f5e6c4" />
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <a href="invitation.html?music=1" class="wax-seal-btn" id="open-invite-btn">
+          <span class="seal-circle" data-field="sealText"></span>
+          <span class="seal-label" data-field="openButtonText"></span>
+        </a>
+
+        <p class="cover-date-hint" data-field="dateHint"></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

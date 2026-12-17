@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amal &amp; Gayathri | Engagement Invitation</title>
+  <meta name="description" content="Join us to celebrate the engagement ceremony of Amal & Gayathri on 28 April 2027 at MGM Auditorium, Elikkulam." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-invitation">
+  <!-- STICKY PILL NAV -->
+  <nav class="sticky-nav" id="top-nav" aria-label="Invitation navigation">
+    <a href="index.html" class="nav-pill">Cover</a>
+    <a href="#invitation" class="nav-pill">Invitation</a>
+    <a href="#remember-date" class="nav-pill">Date</a>
+    <a href="#event" class="nav-pill">Ceremony</a>
+    <a href="#gallery" class="nav-pill">Gallery</a>
+    <a href="#venue" class="nav-pill">Map &amp; Venue</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main id="invite-content" class="main-shell">
+    <!-- 1. SPLIT EDITORIAL HERO -->
+    <section id="invitation" class="panel panel-ivory hero-grid">
+      <div class="hero-left">
+        <div class="arch-badge">
+          <span class="kicker" data-field="heroKicker"></span>
+          <h1 class="script-title" data-field="heroHeading"></h1>
+          <p class="couple-display">
+            <span data-field="firstName"></span>
+            <span class="amp">&amp;</span>
+            <span data-field="secondName"></span>
+          </p>
+          <p class="date-ribbon" data-field="dateHint"></p>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <p class="lead-quote" data-field="heroMessage"></p>
+        <p class="sub-quote" data-field="heroSubMessage"></p>
+
+        <div class="countdown-strip" aria-live="polite">
+          <div class="cd-cell"><span id="cd-days">00</span><small>Days</small></div>
+          <div class="cd-cell"><span id="cd-hours">00</span><small>Hours</small></div>
+          <div class="cd-cell"><span id="cd-mins">00</span><small>Mins</small></div>
+          <div class="cd-cell"><span id="cd-secs">00</span><small>Secs</small></div>
+        </div>
+
+        <div class="hero-cta-row">
+          <a href="#remember-date" class="btn-emerald">Scratch &amp; Save Date</a>
+          <a id="gcal-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-gold-outline">
+            Add to Google Calendar
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SCRATCH CARD & CEREMONY DETAILS -->
+    <section id="remember-date" class="panel panel-emerald two-col-cards">
+      <div class="emerald-card">
+        <p class="kicker kicker-gold" data-field="dateSubheading"></p>
+        <h2 class="script-title script-light" data-field="dateHeading"></h2>
+        <div class="scratch-box" id="scratch-card">
+          <div class="scratch-revealed">
+            <span class="scratch-tag" data-field="scratchLabel"></span>
+            <strong class="scratch-day" data-field="scratchDayMonth"></strong>
+            <span class="scratch-time" data-field="scratchYearTime"></span>
+          </div>
+          <canvas id="scratchCanvas" class="scratch-canvas" aria-label="Scratch to reveal the engagement date"></canvas>
+        </div>
+        <div class="scratch-meta-row">
+          <span class="kicker kicker-gold" data-field="scratchPrompt"></span>
+          <button type="button" class="reset-scratch-link" id="reset-scratch-btn">Reset Foil</button>
+        </div>
+      </div>
+
+      <div id="event" class="ivory-card">
+        <p class="kicker" data-field="eventKicker"></p>
+        <h2 class="script-title" data-field="eventHeading"></h2>
+        <p class="card-intro" data-field="eventIntro"></p>
+
+        <dl class="ceremony-details">
+          <div>
+            <dt>Date</dt>
+            <dd data-field="eventDateDisplay"></dd>
+          </div>
+          <div>
+            <dt>Time</dt>
+            <dd data-field="eventTimeDisplay"></dd>
+          </div>
+          <div>
+            <dt>Venue</dt>
+            <dd data-field="eventVenueShort"></dd>
+          </div>
+        </dl>
+
+        <a href="#venue" class="btn-emerald">View Map &amp; Directions</a>
+      </div>
+    </section>
+
+    <!-- 3. OUR MOMENTS GALLERY -->
+    <section id="gallery" class="panel panel-ivory gallery-panel">
+      <div class="section-head">
+        <p class="kicker" data-field="galleryKicker"></p>
+        <h2 class="script-title" data-field="galleryHeading"></h2>
+      </div>
+
+      <div class="polaroid-grid">
+        <figure class="polaroid polaroid-featured">
+          <img id="gallery-img-main" alt="Couple portrait at Kerala backwaters" hidden />
+          <div class="polaroid-placeholder" id="placeholder-main">
+            <span>&#10048;</span>
+            <strong>Featured Couple Portrait</strong>
+          </div>
+          <figcaption><span data-field="firstName"></span> &amp; <span data-field="secondName"></span></figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid-tilt-left">
+          <img id="gallery-img-1" alt="Couple portrait on Kerala veranda" hidden />
+          <div class="polaroid-placeholder" id="placeholder-1">
+            <span>&#10047;</span>
+            <strong>Our Moments I</strong>
+          </div>
+          <figcaption>Cherished Memories</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid-tilt-right">
+          <img id="gallery-img-2" alt="Couple portrait at twilight garden" hidden />
+          <div class="polaroid-placeholder" id="placeholder-2">
+            <span>&#10047;</span>
+            <strong>Our Moments II</strong>
+          </div>
+          <figcaption>Together Forever</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. VENUE & EMBEDDED MAP LOCATION -->
+    <section id="venue" class="panel panel-ivory venue-map-panel">
+      <div class="venue-info-col">
+        <p class="kicker" data-field="venueKicker"></p>
+        <h2 class="script-title" data-field="venueHeading"></h2>
+        <h3 class="venue-title" data-field="venueCardTitle"></h3>
+        <div class="venue-address-block" id="venue-address-lines"></div>
+
+        <div class="venue-btn-group">
+          <a id="maps-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-emerald">
+            OPEN MAP
+          </a>
+          <button type="button" class="btn-gold-outline" id="share-invite-btn">
+            SHARE INVITATION
+          </button>
+        </div>
+        <p id="share-toast" class="share-toast" role="status" hidden></p>
+      </div>
+
+      <div class="venue-map-col">
+        <div class="map-frame">
+          <iframe
+            id="maps-embed"
+            title="Map location for MGM Auditorium, Elikkulam"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RSVP & BLESSINGS -->
+    <section id="rsvp-section" class="panel panel-ivory rsvp-panel">
+      <div class="section-head">
+        <p class="kicker">KINDLY RESPOND</p>
+        <h2 class="script-title">Blessings &amp; RSVP</h2>
+      </div>
+      <form id="rsvp-form" class="rsvp-form">
+        <div class="rsvp-row">
+          <label>
+            Your Name
+            <input type="text" name="guestName" required placeholder="e.g., Family & Friends" />
+          </label>
+          <label>
+            Attendance
+            <select name="attendance" required>
+              <option value="Joyfully Accepts">Joyfully Accepts</option>
+              <option value="Regretfully Declines">Regretfully Declines</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          Blessings for the Couple
+          <textarea name="message" rows="2" placeholder="Share a warm note or blessing..."></textarea>
+        </label>
+        <button type="submit" class="btn-emerald">Send Wishes</button>
+      </form>
+      <p id="rsvp-status" class="rsvp-status" hidden></p>
+      <ul id="wishes-list" class="wishes-list" hidden></ul>
+    </section>
+
+    <!-- 6. ROYAL EMERALD FOOTER -->
+    <footer class="panel panel-emerald footer-panel">
+      <p class="kicker kicker-gold" data-field="footerKicker"></p>
+      <h2 class="script-title script-light" data-field="footerHeading"></h2>
+      <p class="footer-names"><span data-field="firstName"></span> &amp; <span data-field="secondName"></span></p>
+      <p class="footer-msg" data-field="footerMessage"></p>
+      <p class="footer-smallprint" data-field="footerSmallprint"></p>
+      <p style="margin-top: 1.1rem;"><a href="index.html" style="color: var(--gold-light); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;">Back to Cover Page</a></p>
+    </footer>
+  </main>
+
+  <!-- FLOATING CONTROLS -->
+  <button type="button" class="floating-pill music-pill" id="music-toggle-btn">
+    &#9835; Music: OFF
+  </button>
+  <button type="button" class="floating-pill customize-pill" id="open-customizer" aria-expanded="false">
+    Customize Invite
+  </button>
+
+  <!-- CUSTOMIZER DRAWER -->
+  <aside class="customizer-drawer" id="customizer-drawer" aria-hidden="true">
+    <div class="customizer-header">
+      <h2>Personalize Invite</h2>
+      <button type="button" class="close-btn" id="close-customizer" aria-label="Close customizer">&times;</button>
+    </div>
+    <p class="customizer-hint">
+      Preview edits live, then click <strong>Download config.js</strong> to save them permanently.
+    </p>
+    <form id="customizer-form" class="customizer-form">
+      <label>First Name <input type="text" name="firstName" /></label>
+      <label>Second Name <input type="text" name="secondName" /></label>
+      <label>Monogram <input type="text" name="monogramText" /></label>
+      <label>Seal Initials <input type="text" name="sealText" /></label>
+      <label>Date Hint <input type="text" name="dateHint" /></label>
+      <label>Scratch Day &amp; Month <input type="text" name="scratchDayMonth" /></label>
+      <label>Scratch Year &amp; Time <input type="text" name="scratchYearTime" /></label>
+      <label>Countdown Target (YYYY-MM-DDTHH:MM) <input type="text" name="eventDateLocal" /></label>
+      <label>Event Date Display <input type="text" name="eventDateDisplay" /></label>
+      <label>Event Time Display <input type="text" name="eventTimeDisplay" /></label>
+      <label>Event Venue Short <input type="text" name="eventVenueShort" /></label>
+      <label>Venue Card Title <input type="text" name="venueCardTitle" /></label>
+      <label>Venue Address (one line per row) <textarea name="venueAddressText" rows="4"></textarea></label>
+      <label>Google Maps Link <input type="url" name="mapsUrl" /></label>
+      <label>Embedded Map URL <input type="url" name="mapsEmbedUrl" /></label>
+      <label>Footer Smallprint <input type="text" name="footerSmallprint" /></label>
+
+      <div class="photo-uploads">
+        <p class="upload-title">Background Music (YouTube / Custom Audio)</p>
+        <label>YouTube Song URL or ID <input type="text" name="youtubeVideoId" placeholder="https://youtu.be/2Vv-BfVoq4g" /></label>
+        <label>Or Replace with Local Audio (.mp3 / .wav) <input type="file" accept="audio/*" id="custom-music-file" /></label>
+      </div>
+
+      <div class="photo-uploads">
+        <p class="upload-title">Couple Photos (Optional)</p>
+        <label>Cover &amp; Main Portrait <input type="file" accept="image/*" data-photo-slot="main" /></label>
+        <label>Gallery Collage 1 <input type="file" accept="image/*" data-photo-slot="collage1" /></label>
+        <label>Gallery Collage 2 <input type="file" accept="image/*" data-photo-slot="collage2" /></label>
+      </div>
+
+      <div class="customizer-actions">
+        <button type="button" class="btn-emerald" id="download-config-btn">Download config.js</button>
+        <button type="button" class="btn-gold-outline" id="reset-config-btn">Reset Defaults</button>
+      </div>
+    </form>
+  </aside>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
